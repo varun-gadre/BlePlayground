@@ -42,6 +42,18 @@ To learn more about developing your project with Expo, look at the following res
 - [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
 - [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
+## Local Echo GATT Server
+
+Need a peripheral to pair with the BLE Playground app? A minimal echo server lives in `scripts/echo-gatt-server`.
+
+```bash
+cd scripts/echo-gatt-server
+npm install
+npm start   # optionally prefix with sudo if BlueZ requires it
+```
+
+It advertises the same service/characteristic UUIDs referenced in `app/(tabs)/index.tsx` and simply notifies the exact payload you write from the client, which is enough to validate the chat flow end-to-end.
+
 ## Join the community
 
 Join our community of developers creating universal apps.
